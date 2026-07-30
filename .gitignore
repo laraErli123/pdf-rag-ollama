@@ -1,0 +1,15 @@
+# Generierte Vektordatenbank
+chroma_db/
+
+# macOS-Systemdateien
+.DS_Store
+
+# Jupyter-Zwischenstände
+.ipynb_checkpoints/
+
+# Urheberrechtlich geschütztes Handbuch nicht öffentlich hochladen
+*.pdf
+
+# Python-Cache
+__pycache__/
+*.pyc
